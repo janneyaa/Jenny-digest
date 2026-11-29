@@ -7,6 +7,13 @@
       "category": "个人成长",
       "videos": [
         {
+          "id": "54f7ENyZraU",
+          "title": "Why You’re Afraid to Step on a Scale | Mel Robbins #shorts",
+          "description": "You're not afraid of facing the truth. You're afraid of what you'll have to do once you see it. On this episode of The Mel Robbins ...",
+          "publishedAt": "2026-11-28T16:00:06Z",
+          "url": "https://www.youtube.com/watch?v=54f7ENyZraU"
+        },
+        {
           "id": "u6IU2KmyYWc",
           "title": "The Secret to a Happier Life | Mel Robbins #shorts",
           "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
@@ -19,13 +26,6 @@
           "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
           "publishedAt": "2026-11-26T16:00:38Z",
           "url": "https://www.youtube.com/watch?v=01Bq_JPkwm8"
-        },
-        {
-          "id": "N7rShowwYro",
-          "title": "What Makes a Good Life? The Secret to Happiness, Better Relationships, &amp; More Connection",
-          "description": "In this episode, you'll learn the secret to a better, happier life: connecting with the people around you. When I met my husband ...",
-          "publishedAt": "2026-11-26T10:00:39Z",
-          "url": "https://www.youtube.com/watch?v=N7rShowwYro"
         }
       ]
     },
@@ -152,6 +152,13 @@
       "category": "娱乐",
       "videos": [
         {
+          "id": "LP35M3Auk7M",
+          "title": "TIKTOK DECIDES WHAT WE EAT FOR 24 HOURS!",
+          "description": "we might need to do a healthy version next TUNE IN TO OUR PODCAST - New Episode Every Tuesday! YouTube: ...",
+          "publishedAt": "2026-11-28T14:00:14Z",
+          "url": "https://www.youtube.com/watch?v=LP35M3Auk7M"
+        },
+        {
           "id": "zIY5hAd3X4w",
           "title": "EATING ONLY COSTCO FOOD FOR 24 HOURS!",
           "description": "we love costco omg... TUNE IN TO OUR PODCAST - New Episode Every Tuesday! YouTube: ...",
@@ -164,13 +171,6 @@
           "description": "never again.... TUNE IN TO OUR PODCAST - New Episode Every Tuesday! YouTube: ...",
           "publishedAt": "2026-11-22T14:00:13Z",
           "url": "https://www.youtube.com/watch?v=xi2SFQW9oEk"
-        },
-        {
-          "id": "oFUsHOLBN4g",
-          "title": "SPOILING OUR MOM IN ITALY FOR 24 HOURS *NO BUDGET*",
-          "description": "only the best for mama ha TUNE IN TO OUR PODCAST - New Episode Every Tuesday! YouTube: ...",
-          "publishedAt": "2026-11-21T16:03:07Z",
-          "url": "https://www.youtube.com/watch?v=oFUsHOLBN4g"
         }
       ]
     }
@@ -216,5 +216,5 @@
       ]
     }
   ],
-  "fetchedAt": "2026-11-28T08:40:22.900Z"
+  "fetchedAt": "2026-11-29T08:19:08.033Z"
 }
