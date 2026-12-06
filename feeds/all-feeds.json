@@ -7,6 +7,13 @@
       "category": "个人成长",
       "videos": [
         {
+          "id": "2zgNFANkKFs",
+          "title": "How to Stop Your Voice From Shaking | Mel Robbins #shorts",
+          "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
+          "publishedAt": "2026-12-05T16:00:13Z",
+          "url": "https://www.youtube.com/watch?v=2zgNFANkKFs"
+        },
+        {
           "id": "SQiw0z-de50",
           "title": "The Truth About Multivitamins | Mel Robbins #shorts",
           "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
@@ -19,13 +26,6 @@
           "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
           "publishedAt": "2026-12-03T17:27:21Z",
           "url": "https://www.youtube.com/watch?v=ll-qu3lg5VQ"
-        },
-        {
-          "id": "rPP5jRPsKHo",
-          "title": "The Only 5 Supplements You Actually Need (Stop Wasting Money) | Dr. Rhonda Patrick",
-          "description": "In today's episode, you'll learn about the top 5 supplements that will help you feel your best, when to take them, and exactly how ...",
-          "publishedAt": "2026-12-03T05:00:08Z",
-          "url": "https://www.youtube.com/watch?v=rPP5jRPsKHo"
         }
       ]
     },
@@ -216,5 +216,5 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-05T08:46:52.218Z"
+  "fetchedAt": "2026-12-06T08:32:26.926Z"
 }
