@@ -123,6 +123,13 @@
       "category": "娱乐",
       "videos": [
         {
+          "id": "Oivr47p1-y4",
+          "title": "Jimmy Kimmel | Good Hang with Amy Poehler",
+          "description": "Jimmy Kimmel has a little rascal in him. Amy hangs with the late-night host and talks about his favorite pizza toppings, if women ...",
+          "publishedAt": "2026-12-08T11:00:14Z",
+          "url": "https://www.youtube.com/watch?v=Oivr47p1-y4"
+        },
+        {
           "id": "MTwvzX3yw44",
           "title": "Patti’s storytelling makes us feel alive, Knicks in five.",
           "description": "Patti's storytelling makes us feel alive, Knicks in five.",
@@ -135,13 +142,6 @@
           "description": "The godmother of punk and cool boyfriends.",
           "publishedAt": "2026-12-04T02:00:13Z",
           "url": "https://www.youtube.com/watch?v=MjGdFgbasyw"
-        },
-        {
-          "id": "CiM2mjfTWXY",
-          "title": "Let’s get Professor Cleo Alexander a Law &amp; Order spinoff please.",
-          "description": "Let's get Professor Cleo Alexander a Law & Order spinoff please.",
-          "publishedAt": "2026-12-03T23:12:49Z",
-          "url": "https://www.youtube.com/watch?v=CiM2mjfTWXY"
         }
       ]
     },
@@ -216,5 +216,5 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-07T09:26:31.892Z"
+  "fetchedAt": "2026-12-08T11:38:44.915Z"
 }
