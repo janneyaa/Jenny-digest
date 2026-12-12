@@ -65,6 +65,13 @@
       "category": "个人成长",
       "videos": [
         {
+          "id": "HjQzONCwp24",
+          "title": "The Deep Work Routine That Changed My Life (1 Hour A Day)",
+          "description": "I am begging you to find and commit to your lifes work. Prompt from this video, the Life's Work Finder: ...",
+          "publishedAt": "2026-12-11T18:21:49Z",
+          "url": "https://www.youtube.com/watch?v=HjQzONCwp24"
+        },
+        {
           "id": "zdshL1IcetU",
           "title": "The Most Lucrative AI Business To Start In 2027 (Complete Guide)",
           "description": "Eden - where creatives build businesses: https://eden.so Prompt I mentioned in this video: ...",
@@ -77,13 +84,6 @@
           "description": "Save inspiration, create unique content, and run your entire creator business with Eden: https://eden.so Prompts I mentioned in ...",
           "publishedAt": "2026-10-25T19:38:15Z",
           "url": "https://www.youtube.com/watch?v=CZ5WyfbXtH4"
-        },
-        {
-          "id": "B74niQ96kXM",
-          "title": "How To Make Your First Viral YouTube Video Script",
-          "description": "",
-          "publishedAt": "2026-10-19T17:32:01Z",
-          "url": "https://www.youtube.com/watch?v=B74niQ96kXM"
         }
       ]
     },
@@ -152,6 +152,13 @@
       "category": "娱乐",
       "videos": [
         {
+          "id": "S8PzCH9jhMA",
+          "title": "BEING MY YOUNGEST SISTER&#39;S PERSONAL ASSISTANT *HELP!!!*",
+          "description": "thank you catcakes for the support on our unnie launch :) SHOP OUR BRAND! Website: https://shopunnie.com/ Instagram: ...",
+          "publishedAt": "2026-12-12T13:30:17Z",
+          "url": "https://www.youtube.com/watch?v=S8PzCH9jhMA"
+        },
+        {
           "id": "rqZigEftXbA",
           "title": "TODAY WE ARE DOING OUR FIRST HAND DELIVERY!! can&#39;t wait to see more of you guys later today 🫶",
           "description": "",
@@ -164,13 +171,6 @@
           "description": "",
           "publishedAt": "2026-12-10T20:47:27Z",
           "url": "https://www.youtube.com/watch?v=C_BuOb8EIGo"
-        },
-        {
-          "id": "PMuPSbtwa38",
-          "title": "STARTING A CLOTHING BRAND WITH MY SISTERS! *TURKIYE VLOG*",
-          "description": "SHOP OUR BRAND!! Website: https://shopunnie.com/ Instagram: https://www.instagram.com/unnie TikTok: ...",
-          "publishedAt": "2026-12-10T17:17:00Z",
-          "url": "https://www.youtube.com/watch?v=PMuPSbtwa38"
         }
       ]
     }
@@ -216,5 +216,5 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-11T16:03:47.786Z"
+  "fetchedAt": "2026-12-12T15:20:56.669Z"
 }
