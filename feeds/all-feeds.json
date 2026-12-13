@@ -7,6 +7,13 @@
       "category": "个人成长",
       "videos": [
         {
+          "id": "-7D5dBkoDOg",
+          "title": "How to Ask for What You Want | Mel Robbins #Shorts",
+          "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
+          "publishedAt": "2026-12-12T16:00:38Z",
+          "url": "https://www.youtube.com/watch?v=-7D5dBkoDOg"
+        },
+        {
           "id": "HpVGbHb0nnU",
           "title": "Meet the Four Characters in Your Brain | Mel Robbins #shorts",
           "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
@@ -19,13 +26,6 @@
           "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
           "publishedAt": "2026-12-10T16:00:22Z",
           "url": "https://www.youtube.com/watch?v=g1uKNP6t28Q"
-        },
-        {
-          "id": "qyA5_uVIEy0",
-          "title": "#1 Brain Scientist: How to Activate 100% of Your Brain and Change Your Experience of Life",
-          "description": "You will never experience life the same way after listening to this… At the age of 37, Harvard-trained neuroscientist and ...",
-          "publishedAt": "2026-12-10T05:00:24Z",
-          "url": "https://www.youtube.com/watch?v=qyA5_uVIEy0"
         }
       ]
     },
@@ -216,5 +216,5 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-12T15:20:56.669Z"
+  "fetchedAt": "2026-12-13T14:08:25.394Z"
 }
