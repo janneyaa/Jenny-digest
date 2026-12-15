@@ -7,25 +7,25 @@
       "category": "个人成长",
       "videos": [
         {
+          "id": "WT7Uy9SJ9bc",
+          "title": "The Hidden Side of ADHD | Mel Robbins #shorts",
+          "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
+          "publishedAt": "2026-12-15T16:00:18Z",
+          "url": "https://www.youtube.com/watch?v=WT7Uy9SJ9bc"
+        },
+        {
+          "id": "QXai_BDpNrY",
+          "title": "5 Supplements Everyone Should Take | Mel Robbins #shorts",
+          "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
+          "publishedAt": "2026-12-14T15:57:34Z",
+          "url": "https://www.youtube.com/watch?v=QXai_BDpNrY"
+        },
+        {
           "id": "4nk4pOmAuAg",
           "title": "The Best Expert Advice You’ll Ever Hear: 7 Lessons to Feel Better, Look Better, and Live Better",
           "description": "This is the best advice shared on The Mel Robbins Podcast this year, all in one place. There were 118 episodes of The Mel ...",
           "publishedAt": "2026-12-14T10:00:00Z",
           "url": "https://www.youtube.com/watch?v=4nk4pOmAuAg"
-        },
-        {
-          "id": "xFutz-iXoqI",
-          "title": "The Biggest Misconceptions About Creatine | Mel Robbins #shorts",
-          "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
-          "publishedAt": "2026-12-13T16:00:38Z",
-          "url": "https://www.youtube.com/watch?v=xFutz-iXoqI"
-        },
-        {
-          "id": "-7D5dBkoDOg",
-          "title": "How to Ask for What You Want | Mel Robbins #Shorts",
-          "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
-          "publishedAt": "2026-12-12T16:00:38Z",
-          "url": "https://www.youtube.com/watch?v=-7D5dBkoDOg"
         }
       ]
     },
@@ -35,6 +35,13 @@
       "handle": "ZaraZhangg",
       "category": "个人成长",
       "videos": [
+        {
+          "id": "4Jm0SXocybg",
+          "title": "How I made my personal website: full tutorial",
+          "description": "I finally redesigned my personal website https://www.zarazhang.com/. It's super cute and reflects my own taste. I give a full ...",
+          "publishedAt": "2026-12-15T04:37:02Z",
+          "url": "https://www.youtube.com/watch?v=4Jm0SXocybg"
+        },
         {
           "id": "xLwau2tf45k",
           "title": "How to create tasteful designs with AI (without being a designer)",
@@ -48,13 +55,6 @@
           "description": "\"Read later\" usually means \"read never.\" So I built a Chrome extension that turns your read-later pile into dedicated reading time ...",
           "publishedAt": "2026-06-30T06:13:03Z",
           "url": "https://www.youtube.com/watch?v=Q8g1hod552g"
-        },
-        {
-          "id": "372Iksaz8b0",
-          "title": "Stop making PowerPoints: how to vibe code beautiful HTML slides with AI (22k+ stars on GitHub)",
-          "description": "Frontend Slides is an open source skill I built that turns your coding agent into a slide designer. Instead of a PowerPoint, you get a ...",
-          "publishedAt": "2026-06-23T06:43:42Z",
-          "url": "https://www.youtube.com/watch?v=372Iksaz8b0"
         }
       ]
     },
@@ -123,25 +123,25 @@
       "category": "娱乐",
       "videos": [
         {
+          "id": "tvqejYi1oBU",
+          "title": "Call 555-5555 for a good hang.",
+          "description": "Call 555-5555 for a good hang.",
+          "publishedAt": "2026-12-15T17:50:39Z",
+          "url": "https://www.youtube.com/watch?v=tvqejYi1oBU"
+        },
+        {
+          "id": "WNyGzYcs43A",
+          "title": "Jason Momoa | Good Hang with Amy Poehler",
+          "description": "Jason Momoa keeps it tight like a rubber band. Amy hangs with the 'Aquaman' and 'Dune' star and talks about why sleep is the ...",
+          "publishedAt": "2026-12-15T11:00:12Z",
+          "url": "https://www.youtube.com/watch?v=WNyGzYcs43A"
+        },
+        {
           "id": "a9UtxrvUtIE",
           "title": "Here’s a little news about Huey Lewis.",
           "description": "Here's a little news about Huey Lewis.",
           "publishedAt": "2026-12-10T23:00:03Z",
           "url": "https://www.youtube.com/watch?v=a9UtxrvUtIE"
-        },
-        {
-          "id": "F3xmYwtr8NA",
-          "title": "Just taking it One Day at a Time.",
-          "description": "Just taking it One Day at a Time.",
-          "publishedAt": "2026-12-10T20:20:54Z",
-          "url": "https://www.youtube.com/watch?v=F3xmYwtr8NA"
-        },
-        {
-          "id": "Ud-xR0qx5Lk",
-          "title": "Gonna party like it’s 1999 at the Daytime Emmy Awards.",
-          "description": "Gonna party like it's 1999 at the Daytime Emmy Awards.",
-          "publishedAt": "2026-12-09T22:37:38Z",
-          "url": "https://www.youtube.com/watch?v=Ud-xR0qx5Lk"
         }
       ]
     },
@@ -216,5 +216,5 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-14T15:15:59.441Z"
+  "fetchedAt": "2026-12-15T19:59:53.903Z"
 }
