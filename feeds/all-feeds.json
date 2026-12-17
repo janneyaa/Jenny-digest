@@ -7,25 +7,25 @@
       "category": "个人成长",
       "videos": [
         {
+          "id": "yI2ku4V2DVA",
+          "title": "How to Figure Out Who You Are &amp; What You Really Want",
+          "description": "You can spend your entire life chasing success, trying to make everyone proud, and doing all the things you're supposed to do, ...",
+          "publishedAt": "2026-12-17T05:00:05Z",
+          "url": "https://www.youtube.com/watch?v=yI2ku4V2DVA"
+        },
+        {
+          "id": "xSHMwm1fnlA",
+          "title": "If Your Dream Job Is Draining You Watch This | Mel Robbins #shorts",
+          "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
+          "publishedAt": "2026-12-16T16:00:39Z",
+          "url": "https://www.youtube.com/watch?v=xSHMwm1fnlA"
+        },
+        {
           "id": "WT7Uy9SJ9bc",
           "title": "The Hidden Side of ADHD | Mel Robbins #shorts",
           "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
           "publishedAt": "2026-12-15T16:00:18Z",
           "url": "https://www.youtube.com/watch?v=WT7Uy9SJ9bc"
-        },
-        {
-          "id": "QXai_BDpNrY",
-          "title": "5 Supplements Everyone Should Take | Mel Robbins #shorts",
-          "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
-          "publishedAt": "2026-12-14T15:57:34Z",
-          "url": "https://www.youtube.com/watch?v=QXai_BDpNrY"
-        },
-        {
-          "id": "4nk4pOmAuAg",
-          "title": "The Best Expert Advice You’ll Ever Hear: 7 Lessons to Feel Better, Look Better, and Live Better",
-          "description": "This is the best advice shared on The Mel Robbins Podcast this year, all in one place. There were 118 episodes of The Mel ...",
-          "publishedAt": "2026-12-14T10:00:00Z",
-          "url": "https://www.youtube.com/watch?v=4nk4pOmAuAg"
         }
       ]
     },
@@ -123,25 +123,25 @@
       "category": "娱乐",
       "videos": [
         {
+          "id": "nlcDuAgGyw8",
+          "title": "Middle names were used.",
+          "description": "Middle names were used.",
+          "publishedAt": "2026-12-17T01:39:13Z",
+          "url": "https://www.youtube.com/watch?v=nlcDuAgGyw8"
+        },
+        {
+          "id": "wyBfS17rwTo",
+          "title": "Just casually casting a Dirty Dancing reboot today.",
+          "description": "Just casually casting a Dirty Dancing reboot today.",
+          "publishedAt": "2026-12-16T16:43:39Z",
+          "url": "https://www.youtube.com/watch?v=wyBfS17rwTo"
+        },
+        {
           "id": "0ZZ4XtB_460",
           "title": "A little Instagram PSA for all you motherf******",
           "description": "A little Instagram PSA for all you motherf******",
           "publishedAt": "2026-12-16T02:27:32Z",
           "url": "https://www.youtube.com/watch?v=0ZZ4XtB_460"
-        },
-        {
-          "id": "SYnae0ln024",
-          "title": "We know the Leos won’t be late to the comments♌️",
-          "description": "We know the Leos won't be late to the comments.",
-          "publishedAt": "2026-12-15T21:36:35Z",
-          "url": "https://www.youtube.com/watch?v=SYnae0ln024"
-        },
-        {
-          "id": "tvqejYi1oBU",
-          "title": "Call 555-5555 for a good hang.",
-          "description": "Call 555-5555 for a good hang.",
-          "publishedAt": "2026-12-15T17:50:39Z",
-          "url": "https://www.youtube.com/watch?v=tvqejYi1oBU"
         }
       ]
     },
@@ -151,6 +151,13 @@
       "handle": "hasisters",
       "category": "娱乐",
       "videos": [
+        {
+          "id": "XhUXWVyH0-8",
+          "title": "WE STAYED AT MY LITTLE SISTER&#39;S NYC APARTMENT *VLOG!!*",
+          "description": "she's never letting us sleep over again... SHOP OUR BRAND! Website: https://shopunnie.com/ Instagram: ...",
+          "publishedAt": "2026-12-16T15:00:26Z",
+          "url": "https://www.youtube.com/watch?v=XhUXWVyH0-8"
+        },
         {
           "id": "S8PzCH9jhMA",
           "title": "BEING MY YOUNGEST SISTER&#39;S PERSONAL ASSISTANT *HELP!!!*",
@@ -164,13 +171,6 @@
           "description": "",
           "publishedAt": "2026-12-11T15:30:14Z",
           "url": "https://www.youtube.com/watch?v=rqZigEftXbA"
-        },
-        {
-          "id": "C_BuOb8EIGo",
-          "title": "ANSWERING ALL YOUR EMAILS❤️❤️",
-          "description": "",
-          "publishedAt": "2026-12-10T20:47:27Z",
-          "url": "https://www.youtube.com/watch?v=C_BuOb8EIGo"
         }
       ]
     }
@@ -216,5 +216,5 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-16T12:04:22.502Z"
+  "fetchedAt": "2026-12-17T06:52:47.267Z"
 }
