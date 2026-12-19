@@ -7,6 +7,13 @@
       "category": "个人成长",
       "videos": [
         {
+          "id": "p2u9kSW3QSk",
+          "title": "Every Woman In Her 50s Needs to Hear This | Mel Robbins #shorts",
+          "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
+          "publishedAt": "2026-12-18T16:00:09Z",
+          "url": "https://www.youtube.com/watch?v=p2u9kSW3QSk"
+        },
+        {
           "id": "cI6nyWxmaDA",
           "title": "One Thing Everyone Should Do In Their 20s | Mel Robbins #shorts",
           "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
@@ -19,13 +26,6 @@
           "description": "You can spend your entire life chasing success, trying to make everyone proud, and doing all the things you're supposed to do, ...",
           "publishedAt": "2026-12-17T05:00:05Z",
           "url": "https://www.youtube.com/watch?v=yI2ku4V2DVA"
-        },
-        {
-          "id": "xSHMwm1fnlA",
-          "title": "If Your Dream Job Is Draining You Watch This | Mel Robbins #shorts",
-          "description": "Order your copy of The Let Them Theory https://melrob.co/let-them-theory The #1 Best Selling Book of 2025 Discover how ...",
-          "publishedAt": "2026-12-16T16:00:39Z",
-          "url": "https://www.youtube.com/watch?v=xSHMwm1fnlA"
         }
       ]
     },
@@ -123,6 +123,13 @@
       "category": "娱乐",
       "videos": [
         {
+          "id": "NkAQzZ7jAfw",
+          "title": "This is a metal pod now🤘🎸",
+          "description": "This is a metal pod now.",
+          "publishedAt": "2026-12-18T17:25:34Z",
+          "url": "https://www.youtube.com/watch?v=NkAQzZ7jAfw"
+        },
+        {
           "id": "T-ZG20cojjU",
           "title": "Please note this excludes you @BlueyOfficialChannel",
           "description": "Please note this excludes you @BlueyOfficialChannel.",
@@ -135,13 +142,6 @@
           "description": "Proud to report that Wet Denim took the top spot of our Spotify Wrapped this year.",
           "publishedAt": "2026-12-17T18:05:59Z",
           "url": "https://www.youtube.com/watch?v=oPRiTjBlLvI"
-        },
-        {
-          "id": "nlcDuAgGyw8",
-          "title": "Middle names were used.",
-          "description": "Middle names were used.",
-          "publishedAt": "2026-12-17T01:39:13Z",
-          "url": "https://www.youtube.com/watch?v=nlcDuAgGyw8"
         }
       ]
     },
@@ -216,5 +216,5 @@
       ]
     }
   ],
-  "fetchedAt": "2026-12-18T06:15:10.496Z"
+  "fetchedAt": "2026-12-19T05:55:16.785Z"
 }
